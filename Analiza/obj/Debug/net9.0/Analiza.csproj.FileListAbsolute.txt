@@ -1,0 +1,15 @@
+C:\Users\4Tp\Desktop\Fabian\Analiza\bin\Debug\net9.0\Analiza.exe
+C:\Users\4Tp\Desktop\Fabian\Analiza\bin\Debug\net9.0\Analiza.deps.json
+C:\Users\4Tp\Desktop\Fabian\Analiza\bin\Debug\net9.0\Analiza.runtimeconfig.json
+C:\Users\4Tp\Desktop\Fabian\Analiza\bin\Debug\net9.0\Analiza.dll
+C:\Users\4Tp\Desktop\Fabian\Analiza\bin\Debug\net9.0\Analiza.pdb
+C:\Users\4Tp\Desktop\Fabian\Analiza\obj\Debug\net9.0\Analiza.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\4Tp\Desktop\Fabian\Analiza\obj\Debug\net9.0\Analiza.AssemblyInfoInputs.cache
+C:\Users\4Tp\Desktop\Fabian\Analiza\obj\Debug\net9.0\Analiza.AssemblyInfo.cs
+C:\Users\4Tp\Desktop\Fabian\Analiza\obj\Debug\net9.0\Analiza.csproj.CoreCompileInputs.cache
+C:\Users\4Tp\Desktop\Fabian\Analiza\obj\Debug\net9.0\Analiza.sourcelink.json
+C:\Users\4Tp\Desktop\Fabian\Analiza\obj\Debug\net9.0\Analiza.dll
+C:\Users\4Tp\Desktop\Fabian\Analiza\obj\Debug\net9.0\refint\Analiza.dll
+C:\Users\4Tp\Desktop\Fabian\Analiza\obj\Debug\net9.0\Analiza.pdb
+C:\Users\4Tp\Desktop\Fabian\Analiza\obj\Debug\net9.0\Analiza.genruntimeconfig.cache
+C:\Users\4Tp\Desktop\Fabian\Analiza\obj\Debug\net9.0\ref\Analiza.dll
